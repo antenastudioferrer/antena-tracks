@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Antena Tracks">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#101216">
+<meta name="description" content="Antena Tracks: estudio de grabación multipista para iPad con los plugins Antena, piano roll, mezclador y exportación a Nuendo 15. By Ferrer Leon.">
+<meta name="claude:search" content="Antena Tracks DAW para iPad: grabación de audio multipista, pistas MIDI con piano roll, sintetizador, sampler y batería, teclado virtual con acordes, pads con repetición de nota, mezclador con EQ, compresor, envíos a reverb y delay, plugins Antena (VocalsPro, Drums, MasterBus, Mastering Suite, Rescue) como inserts, deshacer con historial, proyectos guardados, exportación WAV, stems, MIDI y DAWproject para Nuendo 15. By Ferrer Leon.">
+<title>Antena Tracks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"></header>
+<nav id="tabs"></nav>
+<main id="main">
+  <section id="vArrange" class="view"></section>
+  <section id="vMixer" class="view" hidden></section>
+  <section id="vEditor" class="view" hidden></section>
+  <section id="vInst" class="view" hidden></section>
+</main>
+<section id="kbd" hidden></section>
+<div id="toasts"></div>
+<noscript>Antena Tracks necesita JavaScript.</noscript>
+
+<script src="js/util.js"></script>
+<script src="js/instruments.js"></script>
+<script src="js/project.js"></script>
+<!-- plugins Antena: si falta un archivo, ese plugin simplemente no se ofrece -->
+<script src="plugins/antena-vocalspro.meta.js" onerror="void 0"></script>
+<script src="plugins/antena-drums.meta.js" onerror="void 0"></script>
+<script src="plugins/antena-masterbus.meta.js" onerror="void 0"></script>
+<script src="plugins/antena-masteringsuite.meta.js" onerror="void 0"></script>
+<script src="plugins/antena-rescue.meta.js" onerror="void 0"></script>
+<script src="js/engine.js"></script>
+<script src="js/exchange.js"></script>
+<script src="js/ui-core.js"></script>
+<script src="js/ui-arrange.js"></script>
+<script src="js/ui-mixer.js"></script>
+<script src="js/ui-editor.js"></script>
+<script src="js/ui-inst.js"></script>
+<script src="js/ui-files.js"></script>
+<script src="js/main.js"></script>
+<script>
+(function(){ var top=true; try{ top = window.parent===window; }catch(e){ top=false; }
+  if(top && location.protocol==="https:" && "serviceWorker" in navigator){ navigator.serviceWorker.register("sw.js").catch(function(){}); } })();
+</script>
+</body>
+</html>

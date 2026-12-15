@@ -1,10 +1,10 @@
-const V = 'antena-tracks-202612151755';
+const V = 'antena-tracks-202612152355';
 const CORE = ['./', 'icon-180.png','icon-192.png','icon-512.png','index.html','js/engine.js','js/exchange.js','js/instruments.js','js/main.js','js/project.js','js/ui-arrange.js','js/ui-core.js','js/ui-editor.js','js/ui-files.js','js/ui-inst.js','js/ui-mixer.js','js/util.js','manifest.webmanifest','plugins/antena-drums.meta.js','plugins/antena-drums.worklet.js','plugins/antena-masterbus.meta.js','plugins/antena-masterbus.worklet.js','plugins/antena-masteringsuite.meta.js','plugins/antena-masteringsuite.worklet.js','plugins/antena-rescue.meta.js','plugins/antena-rescue.worklet.js','plugins/antena-vocalspro.meta.js','plugins/antena-vocalspro.worklet.js','style.css'];
 const CDN = ['https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap'];
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(V);
-    await c.addAll(CORE);
+    await c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' })));
     await Promise.all(CDN.map(async (u) => { try { const r = await fetch(u, { mode: 'cors' }); if (r.ok) await c.put(u, r); } catch (_) {} }));
     await self.skipWaiting();
   })());

@@ -41,8 +41,8 @@ button { font: inherit; color: inherit; }
 .seg .btn { border: 0; border-radius: 0; border-right: 1px solid var(--line2); }
 .seg .btn:last-child { border-right: 0; }
 .seg.small .btn { min-height: 36px; padding: 0 10px; font-size: 14px; }
-.sel { min-height: 40px; border-radius: 10px; border: 1px solid var(--line2); background: var(--panel2); color: var(--tx); font: inherit; padding: 0 8px; max-width: 220px; }
-.sel.small { min-height: 34px; font-size: 13px; max-width: 80px; }
+.selbox { min-height: 40px; border-radius: 10px; border: 1px solid var(--line2); background: var(--panel2); color: var(--tx); font: inherit; padding: 0 8px; max-width: 220px; }
+.selbox.small { min-height: 34px; font-size: 13px; max-width: 80px; }
 .inp { width: 100%; min-height: 46px; border-radius: 10px; border: 1px solid var(--line2); background: #0b0c0e; color: var(--tx); font: inherit; font-size: 17px; padding: 0 12px; -webkit-user-select: text; user-select: text; }
 .inp.big { width: 140px; text-align: center; font-size: 26px; font-family: var(--fc); font-weight: 600; }
 .mini { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--line2); background: #14171b; font-size: 12px; font-weight: 700; cursor: pointer; padding: 0; color: var(--tx2); touch-action: manipulation; }
@@ -87,6 +87,8 @@ button { font: inherit; color: inherit; }
 .view { position: absolute; inset: 0; display: flex; flex-direction: column; min-height: 0; }
 .toolbar { display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-bottom: 1px solid var(--line); background: var(--panel); overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; min-height: 52px; }
 .toolbar::-webkit-scrollbar { display: none; }
+.btn.grid { display: inline-flex; align-items: center; gap: 6px; }
+.btn.grid svg { width: 18px; height: 18px; }
 .toolbar .acts { margin-left: 6px; padding-left: 8px; border-left: 1px solid var(--line2); }
 .ed-title { font-family: var(--fc); font-size: 16px; white-space: nowrap; margin-right: 4px; }
 .empty-state { margin: auto; text-align: center; padding: 30px; max-width: 420px; }
